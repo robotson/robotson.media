@@ -12,7 +12,8 @@
     <style>
         .wrap { --faint: #939aaa; }
         .block .figure { margin-top: 1.5rem; }
-        .block .prose { margin-top: 1.25rem; }
+        .block .prose { margin-top: 1.25rem; max-width: none; }
+        .block h2 { text-wrap: balance; }
         .hero { padding-top: 2rem; }
         .hero .meta { margin-top: 0.85rem; }
         .block .eyebrow { margin-bottom: 0.7rem; }
@@ -34,33 +35,36 @@
             <a href="#netflix-lakota">02 Netflix Lakota</a>
             <a href="#demoparty">03 DEMOPARTY</a>
             <a href="#estuarymandering">04 Estuarymandering</a>
+            <a href="#writing">05 Writing</a>
         </nav>
     </header>
 
     <section class="block" id="avatar-in-chief">
         <p class="eyebrow">01</p>
-        <h2 class="item"><a href="/work/avatar-in-chief/"><em>The Avatar in Chief</em></a></h2>
+        <h2 class="item"><em>The Avatar in Chief</em></h2>
         <p class="sub">2026 · synthetic media · 6 min 20 sec · <a href="https://neurips.cc/virtual/2026/loc/sydney/160669">NeurIPS 2026 Creative AI Track</a></p>
         <div class="video">
             <iframe src="https://player.vimeo.com/video/1205340555?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="The Avatar in Chief — full film" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
         </div>
         <div class="prose">
-            <p>A speculative segment from <em>60 Minutes</em>, airing in 2037, in which Anderson Cooper files a story on President Alexandria Ocasio-Cortez and the synthetic AI avatar she deployed first as a campaign tool, then as a mode of democratic representation. I made the film in roughly two weeks using generative video, voice cloning, archival footage and compositing.</p>
-            <p>I became attentive to the incidental conventions of television journalism — the footage of a presidential interview being set up, the lighting rigs and production personnel, the choreography of the sit-down itself. I was using generative video to reconstruct the visual evidence of a recording process that never took place.</p>
+            <p><em>The Avatar in Chief</em> is a political deepfake about a future in which politicians have embraced deepfakes of themselves. Borrowing the familiar conventions of television reporting on presidents’ adoption of new media, the film imagines a successor to Roosevelt’s fireside chats, Kennedy’s televised debates and Trump’s Twitter presidency. In a 2037 broadcast of <em>60 Minutes</em>, a visibly aged Anderson Cooper introduces viewers to President Alexandria Ocasio-Cortez’s interactive AI avatar.</p>
+            <p>I produced the film independently over roughly two weeks, using consumer tools for video generation and voice cloning alongside more conventional techniques of editing and compositing. The film intercuts authentic archival footage with synthetic performances, interviews with invented constituents in homes that do not exist, and reconstructions of archival media that were lost or never recorded. Of particular interest to me were the incidental conventions of television journalism — the footage of a presidential interview being set up, the lighting rigs and production personnel, the choreography of the sit-down itself. I used generative video to reconstruct the visual evidence of a recording process that never took place.</p>
+            <p>The avatar combines the functions of the town hall, political advertising and opinion polling in a single conversational interface. Millions of constituents can speak with the president’s avatar every day, but each of them does so in private. What opportunities do they have to hear one another, form shared demands or examine how the system arrives at a consensus on their behalf? What happens when political persuasion and participatory representation merge into the same infrastructure?</p>
         </div>
-        <p class="links"><a href="https://vimeo.com/1205340555">Watch on Vimeo</a></p>
+        <p class="links"><a href="https://vimeo.com/1205340555">Watch on Vimeo</a><a href="https://openreview.net/forum?id=SWh6FtmBsG">Accompanying paper on OpenReview</a></p>
     </section>
 
     <section class="block" id="netflix-lakota">
         <p class="eyebrow">02</p>
-        <h2 class="item"><a href="/work/netflix-lakota/"><em>Netflix Lakota</em></a> and the Lakota translation evaluation</h2>
+        <h2 class="item"><em>Netflix Lakota</em> and the Lakota translation evaluation</h2>
         <p class="sub">2026 · speculative journalism · paper and poster, AmericasNLP Workshop at ACL 2026</p>
         <figure class="figure figure--narrow">
             <a href="/work/netflix-lakota/Netflix-Lakota.pdf?v=1.1"><img src="/work/netflix-lakota/cover.jpg" width="935" height="1210" loading="lazy" alt="Read Netflix Lakota, a fictional magazine feature from the May 2044 issue of Voxlantic (PDF)"></a>
         </figure>
         <div class="prose">
-            <p><em>Netflix Lakota</em> is a work of speculative journalism set in 2044. It imagines a future in which Indigenous nations have assembled a corpus large enough to support automatic dubbing. A phrase coined by a model to translate a dating show becomes a joke on a basketball court and finds its way back into the training data as common usage.</p>
-            <p>To establish a credible timeline for the fiction, I evaluated seven language models on translation in both directions between Lakota and English using 200 sentence pairs from the <em>New Lakota Dictionary</em>. None translated reliably in either direction. I also developed interface mockups for CrowdCorpus, a community corpus-building tool imagined in the story.</p>
+            <p>What would it mean for Indigenous communities struggling to preserve their languages to suddenly find themselves immersed in an abundance of machine-translated media? In <em>Netflix Lakota</em>, a magazine feature dated 2044, a phrase coined by a model to translate a dating show becomes a joke on a basketball court and finds its way back into the training data as common usage.</p>
+            <p>I invented a publication called VOXLANTIC, its name suggesting a history of media consolidation, and adopted the editorial conventions of prestige magazine journalism. I kept the editorial photography grounded and the futuristic elements incidental — a janitorial robot in a school hallway, a retired teacher wearing barely perceptible AR glasses. These technologies are unremarkable to the people who inhabit this world.</p>
+            <p>Much of my worldbuilding involved working backward from this speculative condition. To establish a credible timeline for the fiction, I evaluated seven language models on translation in both directions between Lakota and English using 200 sentence pairs from the <em>New Lakota Dictionary</em>. None translated reliably in either direction. I also developed interface mockups for CrowdCorpus, a fictional platform for the community-governed collection of linguistic data.</p>
         </div>
         <p class="links">
             <a href="/work/netflix-lakota/Netflix-Lakota.pdf?v=1.1">Read the feature (PDF)</a>
@@ -75,33 +79,39 @@
         <h2 class="item"><em>DEMOPARTY</em></h2>
         <p class="sub">2026 · generative installation · local language models on a four-screen cluster</p>
         <div class="prose">
-            <p>DEMOPARTY is a video wall that writes its own demoscene-style graphics programs. Each of four nodes runs a small, fine-tuned language model. Given a random three-word prompt, each model writes a program to produce thirty seconds of animation. The winners play across the wall while the models write the next round of programs.</p>
-            <p>One of the difficulties I encountered in developing <em>DEMOPARTY</em> was constructing a desire signal for the system. I tried training a vision model to judge the animations according to my own preferences. It failed to outperform a simple measure of motion, leaving me wondering how consistent a judge I was myself.</p>
+            <p><em>DEMOPARTY</em> is a video wall that writes its own demoscene-style graphics programs. Given a random three-word prompt, each of four small, fine-tuned language models writes a program to produce thirty seconds of animation. The winners play across the wall while the models write the next round of programs. Some rounds are reserved for hybridizing previous winners, in the hope that the programs might develop stylistic lineages of their own.</p>
+            <p>I see the AI agent harness as an artistic form, with precedents in the compositional scores of Cage and Fluxus and affinities with what Holly Herndon and Mat Dryhurst call protocol art. The creative gesture moves up the stack.</p>
+            <p>One of the difficulties I encountered in developing <em>DEMOPARTY</em> was constructing a desire signal for the system. I spent considerable time watching the animations and giving them a thumbs-up or thumbs-down. The vision model I trained on these judgments failed to outperform a simple measure of motion. In trying to automate my own taste, I confronted a more perplexing question. Were my aesthetic preferences stable enough to teach to a model in the first place?</p>
         </div>
     </section>
 
     <section class="block" id="estuarymandering">
         <p class="eyebrow">04</p>
-        <h2 class="item"><a href="/work/estuarymandering/">Estuarymandering</a></h2>
+        <h2 class="item">Estuarymandering</h2>
         <p class="sub">2026 · speculative cartography · code</p>
         <figure class="figure">
             <a href="/work/estuarymandering/map.jpg"><img src="/work/estuarymandering/map.jpg" width="2400" height="1569" loading="lazy" alt="The United Subbasins of America, a map of 2,456 watershed districts colored by hydrologic region"></a>
         </figure>
         <div class="prose">
-            <p>The United States as 2,456 HUC8 watershed districts, colored by hydrologic region. What if rivers drew congressional districts? Taken literally it is unworkable. An empty desert basin shouldn’t out-vote a dense city. But that is the negotiation the map wants to start, and representation for the water itself is the opening bid.</p>
-            <p>Generated in Python with GeoPandas and Matplotlib from the USGS Watershed Boundary Dataset, queried live from The National Map. The whole map is reproducible from a Makefile, and the code is open.</p>
+            <p><em>Estuarymandering</em> is an exercise in speculative cartography that imagines the reorganization of American political geography around the hydrological features of the continent. What would it mean for the inhabitants of a watershed to constitute a political constituency? What obligations might arise between communities upstream and downstream of one another?</p>
+            <p>Taken literally, the proposal is unworkable. An empty desert basin shouldn’t outvote a dense city. But that is the negotiation the map wants to start, and representation for the water itself is the opening bid.</p>
+            <p>I generated the map in Python with GeoPandas and Matplotlib, querying the USGS Watershed Boundary Dataset through The National Map. The whole map is reproducible from a Makefile.</p>
         </div>
         <p class="links"><a href="/work/estuarymandering/map.jpg">Full-size map</a><a href="https://github.com/robotson/estuarymandering">Code on GitHub</a></p>
     </section>
 
-    <section class="block" id="also">
-        <h2 class="eyebrow">Also</h2>
-        <ul class="entries">
-            <li><span class="when">2026</span><span class="what"><a href="/work/epistemic-surrender/"><strong><em>Epistemic Surrender</em></strong></a><span class="note">A satirical deepfake supercut in which cloned tech executives recite a shared script warning about “cognitive security.”</span></span></li>
-            <li><span class="when">2025–2026</span><span class="what"><a href="https://neomania.net/"><strong><em>Neomania</em></strong></a><span class="note">A long-form podcast about technology and the future. Ten episodes with artists, writers and technologists.</span></span></li>
-        </ul>
+    <section class="block" id="writing">
+        <p class="eyebrow">05 · Writing</p>
+        <h2 class="item">The Platonic Representation Hypothesis and the Vector Space as Evidence</h2>
+        <p class="sub">2026 · independent essay · 23 pages</p>
+        <div class="prose">
+            <p>In their 2024 position paper “The Platonic Representation Hypothesis,” a group of machine learning researchers at MIT propose that increasingly capable AI models are converging on a shared statistical representation of reality. I examine the experimental evidence for this proposition alongside three readings of the hypothesis from contemporary philosophy and media theory, organized around the concepts of exchange, generalization and construction.</p>
+            <p>A learned vector space is itself made of representations, but it can also serve as an instrument for the study of representation. Longstanding questions of equivalence, correspondence and commensurability take on a different character when they can be posed experimentally in the vector space.</p>
+        </div>
+        <p class="links"><a href="vector-space-as-evidence.pdf">Read the essay (PDF)</a></p>
     </section>
-    <footer class="colophon">Lance Robertson · <a href="/work/">Work</a> · <a href="/cv/">CV</a></footer>
+
+    <footer class="colophon">Lance Robertson · <a href="/work/">More work</a> · <a href="/cv/">CV</a></footer>
 </main>
 </body>
 </html>
