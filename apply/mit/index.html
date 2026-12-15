@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Portfolio — Lance Robertson</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/work.css">
+    <style>
+        .wrap { --faint: #939aaa; }
+        .block .figure { margin-top: 1.5rem; }
+        .block .prose { margin-top: 1.25rem; }
+        .hero { padding-top: 2rem; }
+        .hero .meta { margin-top: 0.85rem; }
+        .block .eyebrow { margin-bottom: 0.7rem; }
+        #avatar-in-chief { padding-top: 1rem; }
+        .index { margin-top: 1.5rem; }
+        .index a { color: var(--cold); }
+        .block { scroll-margin-top: 0.5rem; }
+        a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    </style>
+</head>
+<body>
+<main class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">robotson.media</a> / portfolio</nav>
+    <header class="hero hero--left">
+        <h1 class="title">Portfolio</h1>
+        <p class="meta">Lance Robertson · <a href="/cv/">CV</a> · robotsun [at] gmail [dot] com</p>
+        <nav class="links index" aria-label="Selected projects">
+            <a href="#avatar-in-chief">01 The Avatar in Chief</a>
+            <a href="#netflix-lakota">02 Netflix Lakota</a>
+            <a href="#demoparty">03 DEMOPARTY</a>
+            <a href="#estuarymandering">04 Estuarymandering</a>
+        </nav>
+    </header>
+
+    <section class="block" id="avatar-in-chief">
+        <p class="eyebrow">01</p>
+        <h2 class="item"><a href="/work/avatar-in-chief/"><em>The Avatar in Chief</em></a></h2>
+        <p class="sub">2026 · synthetic media · 6 min 20 sec · <a href="https://neurips.cc/virtual/2026/loc/sydney/160669">NeurIPS 2026 Creative AI Track</a></p>
+        <div class="video">
+            <iframe src="https://player.vimeo.com/video/1205340555?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="The Avatar in Chief — full film" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="prose">
+            <p>A speculative segment from <em>60 Minutes</em>, airing in 2037, in which Anderson Cooper files a story on President Alexandria Ocasio-Cortez and the synthetic AI avatar she deployed first as a campaign tool, then as a mode of democratic representation. I made the film in roughly two weeks using generative video, voice cloning, archival footage and compositing.</p>
+            <p>I became attentive to the incidental conventions of television journalism — the footage of a presidential interview being set up, the lighting rigs and production personnel, the choreography of the sit-down itself. I was using generative video to reconstruct the visual evidence of a recording process that never took place.</p>
+        </div>
+        <p class="links"><a href="https://vimeo.com/1205340555">Watch on Vimeo</a></p>
+    </section>
+
+    <section class="block" id="netflix-lakota">
+        <p class="eyebrow">02</p>
+        <h2 class="item"><a href="/work/netflix-lakota/"><em>Netflix Lakota</em></a> and the Lakota translation evaluation</h2>
+        <p class="sub">2026 · speculative journalism · paper and poster, AmericasNLP Workshop at ACL 2026</p>
+        <figure class="figure figure--narrow">
+            <a href="/work/netflix-lakota/Netflix-Lakota.pdf?v=1.1"><img src="/work/netflix-lakota/cover.jpg" width="935" height="1210" loading="lazy" alt="Read Netflix Lakota, a fictional magazine feature from the May 2044 issue of Voxlantic (PDF)"></a>
+        </figure>
+        <div class="prose">
+            <p><em>Netflix Lakota</em> is a work of speculative journalism set in 2044. It imagines a future in which Indigenous nations have assembled a corpus large enough to support automatic dubbing. A phrase coined by a model to translate a dating show becomes a joke on a basketball court and finds its way back into the training data as common usage.</p>
+            <p>To establish a credible timeline for the fiction, I evaluated seven language models on translation in both directions between Lakota and English using 200 sentence pairs from the <em>New Lakota Dictionary</em>. None translated reliably in either direction. I also developed interface mockups for CrowdCorpus, a community corpus-building tool imagined in the story.</p>
+        </div>
+        <p class="links">
+            <a href="/work/netflix-lakota/Netflix-Lakota.pdf?v=1.1">Read the feature (PDF)</a>
+            <a href="https://aclanthology.org/2026.americasnlp-6.2/">Paper (ACL Anthology)</a>
+            <a href="https://github.com/robotson/lakota-translation-benchmark">Code and results</a>
+            <a href="/work/netflix-lakota/poster.jpg">Research poster</a>
+        </p>
+    </section>
+
+    <section class="block" id="demoparty">
+        <p class="eyebrow">03</p>
+        <h2 class="item"><em>DEMOPARTY</em></h2>
+        <p class="sub">2026 · generative installation · local language models on a four-screen cluster</p>
+        <div class="prose">
+            <p>DEMOPARTY is a video wall that writes its own demoscene-style graphics programs. Each of four nodes runs a small, fine-tuned language model. Given a random three-word prompt, each model writes a program to produce thirty seconds of animation. The winners play across the wall while the models write the next round of programs.</p>
+            <p>One of the difficulties I encountered in developing <em>DEMOPARTY</em> was constructing a desire signal for the system. I tried training a vision model to judge the animations according to my own preferences. It failed to outperform a simple measure of motion, leaving me wondering how consistent a judge I was myself.</p>
+        </div>
+    </section>
+
+    <section class="block" id="estuarymandering">
+        <p class="eyebrow">04</p>
+        <h2 class="item"><a href="/work/estuarymandering/">Estuarymandering</a></h2>
+        <p class="sub">2026 · speculative cartography · code</p>
+        <figure class="figure">
+            <a href="/work/estuarymandering/map.jpg"><img src="/work/estuarymandering/map.jpg" width="2400" height="1569" loading="lazy" alt="The United Subbasins of America, a map of 2,456 watershed districts colored by hydrologic region"></a>
+        </figure>
+        <div class="prose">
+            <p>The United States as 2,456 HUC8 watershed districts, colored by hydrologic region. What if rivers drew congressional districts? Taken literally it is unworkable. An empty desert basin shouldn’t out-vote a dense city. But that is the negotiation the map wants to start, and representation for the water itself is the opening bid.</p>
+            <p>Generated in Python with GeoPandas and Matplotlib from the USGS Watershed Boundary Dataset, queried live from The National Map. The whole map is reproducible from a Makefile, and the code is open.</p>
+        </div>
+        <p class="links"><a href="/work/estuarymandering/map.jpg">Full-size map</a><a href="https://github.com/robotson/estuarymandering">Code on GitHub</a></p>
+    </section>
+
+    <section class="block" id="also">
+        <h2 class="eyebrow">Also</h2>
+        <ul class="entries">
+            <li><span class="when">2026</span><span class="what"><a href="/work/epistemic-surrender/"><strong><em>Epistemic Surrender</em></strong></a><span class="note">A satirical deepfake supercut in which cloned tech executives recite a shared script warning about “cognitive security.”</span></span></li>
+            <li><span class="when">2025–2026</span><span class="what"><a href="https://neomania.net/"><strong><em>Neomania</em></strong></a><span class="note">A long-form podcast about technology and the future. Ten episodes with artists, writers and technologists.</span></span></li>
+        </ul>
+    </section>
+    <footer class="colophon">Lance Robertson · <a href="/work/">Work</a> · <a href="/cv/">CV</a></footer>
+</main>
+</body>
+</html>
