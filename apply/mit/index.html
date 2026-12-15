@@ -16,6 +16,7 @@
         .block h2 { text-wrap: balance; }
         .hero { padding-top: 2rem; }
         .hero .meta { margin-top: 0.85rem; }
+        #contact { text-transform: none; letter-spacing: normal; }
         .block .eyebrow { margin-bottom: 0.7rem; }
         #avatar-in-chief { padding-top: 1rem; }
         .index { margin-top: 1.5rem; }
@@ -29,7 +30,15 @@
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">robotson.media</a> / portfolio</nav>
     <header class="hero hero--left">
         <h1 class="title">Portfolio</h1>
-        <p class="meta">Lance Robertson · <a href="/cv/">CV</a> · robotsun [at] gmail [dot] com</p>
+        <p class="meta">Lance Robertson · <a href="/cv/">CV</a> · <span id="contact">robotsun [at] gmail [dot] com</span></p>
+        <script>
+            const contact = document.getElementById('contact');
+            const email = ['robotsun', 'gmail.com'].join('@');
+            const link = document.createElement('a');
+            link.href = 'mailto:' + email;
+            link.textContent = email;
+            contact.replaceChildren(link);
+        </script>
         <nav class="links index" aria-label="Selected projects">
             <a href="#avatar-in-chief">01 The Avatar in Chief</a>
             <a href="#netflix-lakota">02 Netflix Lakota</a>
