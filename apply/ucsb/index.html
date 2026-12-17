@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Portfolio — Lance Robertson</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/work.css">
+    <style>
+        .wrap { --faint: #939aaa; }
+        .block .figure { margin-top: 1.5rem; }
+        .block .prose { margin-top: 1.25rem; max-width: none; }
+        .block h2 { text-wrap: balance; }
+        .hero { padding-top: 2rem; }
+        .hero .meta { margin-top: 0.85rem; }
+        #contact { text-transform: none; letter-spacing: normal; }
+        .block .eyebrow { margin-bottom: 0.7rem; }
+        #demoparty { padding-top: 1rem; }
+        .figure--phone { max-width: 320px; }
+        .figure--phone a { display: block; }
+        .index { margin-top: 1.5rem; column-gap: 1rem; }
+        .index a { color: var(--cold); }
+        .block { scroll-margin-top: 0.5rem; }
+        a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    </style>
+</head>
+<body>
+<main class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">robotson.media</a> / portfolio</nav>
+    <header class="hero hero--left">
+        <h1 class="title">Portfolio</h1>
+        <p class="meta">Lance Robertson · <a href="/cv/">CV</a> · <span id="contact">robotsun [at] gmail [dot] com</span></p>
+        <script>
+            const contact = document.getElementById('contact');
+            const email = ['robotsun', 'gmail.com'].join('@');
+            const link = document.createElement('a');
+            link.href = 'mailto:' + email;
+            link.textContent = email;
+            contact.replaceChildren(link);
+        </script>
+        <nav class="links index" aria-label="Selected projects">
+            <a href="#demoparty">01 DEMOPARTY</a>
+            <a href="#rhymerush">02 RhymeRush</a>
+            <a href="#avatar-in-chief">03 The Avatar in Chief</a>
+            <a href="#netflix-lakota">04 Netflix Lakota</a>
+            <a href="#estuarymandering">05 Estuarymandering</a>
+            <a href="#writing">06 Writing</a>
+        </nav>
+    </header>
+
+    <section class="block" id="demoparty">
+        <p class="eyebrow">01</p>
+        <h2 class="item"><em>DEMOPARTY</em></h2>
+        <p class="sub">2026 · generative installation · a locally hosted language model and a four-screen video wall</p>
+        <p class="sub" id="demo-warning">Abbreviated replay · 1 min 21 sec · silent<br><strong>This video contains flashing imagery.</strong></p>
+        <div class="video">
+            <iframe src="https://player.vimeo.com/video/1255550267?title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autoplay=0&amp;loop=0" title="DEMOPARTY — abbreviated replay" aria-describedby="demo-warning" allow="fullscreen; picture-in-picture; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="prose">
+            <p><em>DEMOPARTY</em> is a video wall that writes its own graphics programs. Four instances of a coding model I fine-tuned compete to write small Python programs that produce thirty seconds of demoscene-style animation. An automated judge selects the winning animation, which plays across the wall while the models prepare their next submissions. Some rounds are reserved for hybridizing previous winners, in the hope that the programs might develop stylistic lineages of their own.</p>
+            <p>What interests me about generative AI is the opportunity it affords artists to reconsider where in a computational system the creative act takes place. In <em>DEMOPARTY</em>, decisions about how the models compete, how their work is evaluated, and what they inherit from previous generations become compositional decisions. In this respect, I see the design of AI agent harnesses for artistic purposes as a continuation of a long tradition of chance-based art and aleatoric composition.</p>
+            <p>One of the difficulties I encountered in developing <em>DEMOPARTY</em> was constructing a desire signal for the system. I spent considerable time watching the animations and assigning them thumbs-up or thumbs-down ratings. The vision model I trained on these judgments failed to outperform simpler heuristics based on onscreen motion and other measures of visual activity. I ultimately abandoned the attempt to automate my own taste because I couldn't establish empirically that my aesthetic preferences were sufficiently stable for a neural model to learn.</p>
+        </div>
+        <p class="links"><a href="https://vimeo.com/1255550267">Watch on Vimeo</a></p>
+    </section>
+
+    <section class="block" id="rhymerush">
+        <p class="eyebrow">02</p>
+        <h2 class="item"><em>RhymeRush</em></h2>
+        <p class="sub">2023 · browser game · <a href="https://rhymerush.com/">Play at rhymerush.com</a></p>
+        <figure class="figure figure--phone">
+            <a href="https://rhymerush.com/"><img src="rhymerush.jpg" width="390" height="640" loading="lazy" alt="Play RhymeRush. A round in progress with the word STORE and 42 seconds remaining."></a>
+        </figure>
+        <div class="prose">
+            <p>I had been writing poetry for a good many years before I had occasion to decide how many points a slant rhyme was worth.</p>
+            <p>In <em>RhymeRush</em>, it’s five, plus a bonus for phonetic similarity. You have ninety seconds to come up with as many rhymes as you can for a single word.</p>
+            <p>I began work on the rhyme engine while learning to program, as part of an unfinished experiment in poetic autocomplete. I adapted a syllabified version of the Carnegie Mellon Pronouncing Dictionary, devising a single-character notation for the phonemes so I could write regular expressions to match patterns of sound and stress.</p>
+        </div>
+    </section>
+
+    <section class="block" id="avatar-in-chief">
+        <p class="eyebrow">03</p>
+        <h2 class="item"><em>The Avatar in Chief</em></h2>
+        <p class="sub">2026 · synthetic media · 6 min 21 sec · <a href="https://neurips.cc/virtual/2026/loc/sydney/160669">NeurIPS 2026 Creative AI Track</a></p>
+        <div class="video">
+            <iframe src="https://player.vimeo.com/video/1205340555?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="The Avatar in Chief — full film" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="prose">
+            <p><em>The Avatar in Chief</em> is a political deepfake about a future in which politicians have embraced deepfakes of themselves. Borrowing the familiar conventions of television reporting on presidents’ adoption of new media, the film imagines a successor to Roosevelt’s fireside chats, Kennedy’s televised debates, and Trump’s Twitter presidency. In a 2037 broadcast of <em>60 Minutes</em>, a visibly aged Anderson Cooper introduces viewers to President Alexandria Ocasio-Cortez’s interactive AI avatar.</p>
+            <p>I produced the film independently over roughly two weeks, using consumer tools for video generation and voice cloning alongside more conventional techniques of editing and compositing. The film intercuts authentic archival footage with synthetic performances, interviews with invented constituents in homes that do not exist, and reconstructions of archival media that were lost or never recorded. Of particular interest to me were the incidental conventions of television journalism — the walk-and-talk along the White House colonnade, the wide shot of the host and interview subject taking their seats amid the lighting equipment. I used generative video to reconstruct the visual evidence of a recording process that never took place.</p>
+            <p>The avatar in the film combines the functions of the town hall, political advertising, and opinion polling in a single conversational interface. Millions of constituents can speak with the president’s avatar every day, but each of them does so in private. What opportunities do they have to hear one another, form shared demands, or examine how the system arrives at a consensus on their behalf? What happens when political persuasion and participatory representation merge into the same infrastructure?</p>
+        </div>
+        <p class="links"><a href="https://vimeo.com/1205340555">Watch on Vimeo</a><a href="https://openreview.net/forum?id=SWh6FtmBsG">Accompanying paper on OpenReview</a><a href="avatar-in-chief-poster.pdf">NeurIPS production and provenance poster (PDF)</a></p>
+    </section>
+
+    <section class="block" id="netflix-lakota">
+        <p class="eyebrow">04</p>
+        <h2 class="item"><em>Netflix Lakota</em></h2>
+        <p class="sub">2026 · speculative journalism and machine translation research · AmericasNLP Workshop at ACL 2026</p>
+        <figure class="figure figure--narrow">
+            <a href="/work/netflix-lakota/Netflix-Lakota.pdf?v=1.1"><img src="/work/netflix-lakota/cover.jpg" width="935" height="1210" loading="lazy" alt="Read Netflix Lakota, a fictional magazine feature from the May 2044 issue of Voxlantic (PDF)"></a>
+        </figure>
+        <div class="prose">
+            <p>What would it mean for Indigenous communities struggling to preserve their languages to suddenly find themselves immersed in an abundance of machine-translated media? Drawing on my Dakota and Lakota heritage, I explore this question in <em>Netflix Lakota</em>, a speculative magazine feature dated 2044. I borrowed the conventions of long-form magazine journalism to establish the diegetic reality of the reporting, from an invented masthead to editorial photography in which the science-fictional elements appear incidental.</p>
+            <p>One of the premises of the piece is that the most formidable obstacles to developing Indigenous AI under Indigenous governance are not technical but rather social and political. In constructing the intervening history, I imagined a successful language revitalization movement, a crowdsourced effort to assemble linguistic training data, and the formation of an international alliance of Indigenous data trusts capable of negotiating licensing agreements with streaming platforms.</p>
+            <p>In the course of my worldbuilding, it became important to me to benchmark the current state of Lakota machine translation. I found that none of the frontier models I evaluated could reliably translate between Lakota and English in either direction. This research grew into a paper published in the proceedings of the AmericasNLP Workshop at ACL 2026.</p>
+        </div>
+        <p class="links">
+            <a href="/work/netflix-lakota/Netflix-Lakota.pdf?v=1.1">Read the feature (PDF)</a>
+            <a href="https://aclanthology.org/2026.americasnlp-6.2/">Research paper (ACL Anthology)</a>
+            <a href="https://github.com/robotson/lakota-translation-benchmark">Code and results</a>
+        </p>
+    </section>
+
+    <section class="block" id="estuarymandering">
+        <p class="eyebrow">05</p>
+        <h2 class="item">Estuarymandering</h2>
+        <p class="sub">2026 · speculative cartography · code</p>
+        <figure class="figure">
+            <a href="/work/estuarymandering/map.jpg"><img src="/work/estuarymandering/map.jpg" width="2400" height="1569" loading="lazy" alt="The United Subbasins of America, a map of 2,456 watershed districts colored by hydrologic region"></a>
+        </figure>
+        <div class="prose">
+            <p>American electoral districts are largely indifferent to ecology but often deliberately drawn to preserve political power. What would it mean for the inhabitants of a watershed to constitute a political constituency? In <em>Estuarymandering</em>, I revisited the nineteenth-century geologist John Wesley Powell’s proposal to organize the settlement and governance of the American West around watersheds.</p>
+            <p>I imagined expanding the House of Representatives to 2,456 seats, one for every hydrological subbasin in the United States. Taken literally, the proposal is unworkable. An empty desert basin shouldn’t have the same voice as a densely populated city. But the fractal character of drainage systems suggests a way to reconcile hydrological boundaries with the principle of one person, one vote. Sparsely populated basins could be algorithmically merged downstream and densely populated ones subdivided at successive tributaries.</p>
+            <p>The larger ambition of the project is to renegotiate the terms of political representation — who, or what, is entitled to a voice in government. Giving the water itself a seat in Congress seemed like a good opening bid.</p>
+            <p>I generated the map in Python with GeoPandas and Matplotlib, querying the USGS Watershed Boundary Dataset through The National Map. The entire map is reproducible from a Makefile.</p>
+        </div>
+        <p class="links"><a href="/work/estuarymandering/map.jpg">Full-size map</a><a href="https://github.com/robotson/estuarymandering">Code on GitHub</a></p>
+    </section>
+
+    <section class="block" id="writing">
+        <p class="eyebrow">06 · Writing</p>
+        <h2 class="item">The Platonic Representation Hypothesis and the Vector Space as Evidence</h2>
+        <p class="sub">2026 · independent essay · 20 pages</p>
+        <div class="prose">
+            <p>In their 2024 position paper “The Platonic Representation Hypothesis,” a group of machine learning researchers at MIT propose that increasingly capable AI models are converging on a “shared statistical model of reality.” I examine the experimental evidence for this proposition alongside three readings of the hypothesis from contemporary philosophy and media theory, organized around the concepts of exchange, generalization, and construction.</p>
+            <p>What can the geometries of learned vector spaces be taken as evidence of? The similarities observed across independently trained models might tell us something about the structure of reality, the technical culture that produces these models, or the computational problems they are designed to solve. I consider what is at stake in drawing knowledge claims from a medium that is itself becoming increasingly influential in the organization of knowledge and cultural production.</p>
+        </div>
+        <p class="links"><a href="vector-space-as-evidence.pdf">Read the essay (PDF)</a></p>
+    </section>
+
+    <footer class="colophon">Lance Robertson · <a href="/work/">More work</a> · <a href="/cv/">CV</a></footer>
+</main>
+</body>
+</html>
