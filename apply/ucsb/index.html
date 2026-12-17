@@ -25,7 +25,7 @@
         .verse { margin: 2rem 0; padding-left: 1.25rem; border-left: 1px solid var(--cold); font: clamp(1rem, 4.5vw, 1.3rem)/1.55 Georgia, serif; }
         .verse p { margin: 0; }
         @media (min-width: 760px) {
-            .index { display: grid; grid-template-columns: repeat(4, max-content); column-gap: 1.8rem; }
+            .index { display: grid; grid-template-columns: repeat(3, max-content); column-gap: 1.8rem; }
         }
         .index a { color: var(--cold); }
         .block { scroll-margin-top: 0.5rem; }
@@ -52,8 +52,7 @@
             <a href="#pulse-and-static">03 Pulse and Static</a>
             <a href="#avatar-in-chief">04 The Avatar in Chief</a>
             <a href="#netflix-lakota">05 Netflix Lakota</a>
-            <a href="#estuarymandering">06 Estuarymandering</a>
-            <a href="#writing">07 Writing</a>
+            <a href="#writing">06 Writing</a>
         </nav>
     </header>
 
@@ -139,24 +138,8 @@
         </p>
     </section>
 
-    <section class="block" id="estuarymandering">
-        <p class="eyebrow">06</p>
-        <h2 class="item">Estuarymandering</h2>
-        <p class="sub">2026 · speculative cartography · code</p>
-        <figure class="figure">
-            <a href="/work/estuarymandering/map.jpg"><img src="/work/estuarymandering/map.jpg" width="2400" height="1569" loading="lazy" alt="The United Subbasins of America, a map of 2,456 watershed districts colored by hydrologic region"></a>
-        </figure>
-        <div class="prose">
-            <p>American electoral districts are largely indifferent to ecology but often deliberately drawn to preserve political power. What would it mean for the inhabitants of a watershed to constitute a political constituency? In <em>Estuarymandering</em>, I revisited the nineteenth-century geologist John Wesley Powell’s proposal to organize the settlement and governance of the American West around watersheds.</p>
-            <p>I imagined expanding the House of Representatives to 2,456 seats, one for every hydrological subbasin in the United States. Taken literally, the proposal is unworkable. An empty desert basin shouldn’t have the same voice as a densely populated city. But the fractal character of drainage systems suggests a way to reconcile hydrological boundaries with the principle of one person, one vote. Sparsely populated basins could be algorithmically merged downstream and densely populated ones subdivided at successive tributaries.</p>
-            <p>The larger ambition of the project is to renegotiate the terms of political representation — who, or what, is entitled to a voice in government. Giving the water itself a seat in Congress seemed like a good opening bid.</p>
-            <p>I generated the map in Python with GeoPandas and Matplotlib, querying the USGS Watershed Boundary Dataset through The National Map. The entire map is reproducible from a Makefile.</p>
-        </div>
-        <p class="links"><a href="/work/estuarymandering/map.jpg">Full-size map</a><a href="https://github.com/robotson/estuarymandering">Code on GitHub</a></p>
-    </section>
-
     <section class="block" id="writing">
-        <p class="eyebrow">07 · Writing</p>
+        <p class="eyebrow">06 · Writing</p>
         <h2 class="item">The Platonic Representation Hypothesis and the Vector Space as Evidence</h2>
         <p class="sub">2026 · independent essay · 20 pages</p>
         <div class="prose">
