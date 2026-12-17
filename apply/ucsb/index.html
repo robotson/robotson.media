@@ -80,9 +80,9 @@
             <a href="https://rhymerush.com/"><img src="rhymerush.jpg" width="390" height="640" loading="lazy" alt="Play RhymeRush. A round in progress with the word STORE and 42 seconds remaining."></a>
         </figure>
         <div class="prose">
-            <p>I had been writing poetry for a good many years before I had occasion to decide how many points a slant rhyme was worth.</p>
-            <p>In <em>RhymeRush</em>, it’s five, plus a bonus for phonetic similarity. You have ninety seconds to come up with as many rhymes as you can for a single word.</p>
-            <p>I began work on the rhyme engine while learning to program, as part of an unfinished experiment in poetic autocomplete. I adapted a syllabified version of the Carnegie Mellon Pronouncing Dictionary, devising a single-character notation for the phonemes so I could write regular expressions to match patterns of sound and stress.</p>
+            <p><em>RhymeRush</em> is a browser-based word game in which players have ninety seconds to come up with as many rhymes as possible for a given word. In addition to perfect rhymes, the game rewards several varieties of slant rhyme, employing a collection of algorithms to identify patterns of assonance and consonance. A comprehensive dictionary of slant rhymes would be an impossibly cumbersome volume. It’s the sort of thing that lends itself particularly well to software.</p>
+            <p>The rhyme engine builds on work I began over a decade ago, when I was first learning to program. It was originally conceived as part of a more ambitious experiment in computational literature that I referred to, somewhat prosaically, as “poetic autocomplete.”</p>
+            <p>I adapted a syllabified version of the Carnegie Mellon Pronouncing Dictionary, devising a single-character encoding of its phonemes that allowed me to calculate the Levenshtein distance between pronunciations. This provides a serviceable, if somewhat crude, approximation of phonetic similarity. All phoneme substitutions incur the same penalty, regardless of how closely related the sounds are. A more sophisticated rhyme engine might take into account the articulatory features of the phonemes themselves.</p>
         </div>
     </section>
 
