@@ -22,6 +22,11 @@
         .figure--phone { max-width: 320px; }
         .figure--phone a { display: block; }
         .index { margin-top: 1.5rem; column-gap: 1rem; }
+        .verse { margin: 2rem 0; padding-left: 1.25rem; border-left: 1px solid var(--cold); font: clamp(1rem, 4.5vw, 1.3rem)/1.55 Georgia, serif; }
+        .verse p { margin: 0; }
+        @media (min-width: 760px) {
+            .index { display: grid; grid-template-columns: repeat(4, max-content); column-gap: 1.8rem; }
+        }
         .index a { color: var(--cold); }
         .block { scroll-margin-top: 0.5rem; }
         a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
@@ -44,10 +49,11 @@
         <nav class="links index" aria-label="Selected projects">
             <a href="#demoparty">01 DEMOPARTY</a>
             <a href="#rhymerush">02 RhymeRush</a>
-            <a href="#avatar-in-chief">03 The Avatar in Chief</a>
-            <a href="#netflix-lakota">04 Netflix Lakota</a>
-            <a href="#estuarymandering">05 Estuarymandering</a>
-            <a href="#writing">06 Writing</a>
+            <a href="#pulse-and-static">03 Pulse and Static</a>
+            <a href="#avatar-in-chief">04 The Avatar in Chief</a>
+            <a href="#netflix-lakota">05 Netflix Lakota</a>
+            <a href="#estuarymandering">06 Estuarymandering</a>
+            <a href="#writing">07 Writing</a>
         </nav>
     </header>
 
@@ -81,8 +87,26 @@
         </div>
     </section>
 
-    <section class="block" id="avatar-in-chief">
+    <section class="block" id="pulse-and-static">
         <p class="eyebrow">03</p>
+        <h2 class="item"><em>Pulse and Static</em></h2>
+        <p class="sub">2023 · poetry · The Eitch</p>
+        <blockquote class="verse">
+            <p>now you’re frozen in sediment<br>
+            while we’re mining for sentiment<br>
+            while we’re modeling topics<br>
+            while we’re gathering evidence<br>
+            while we’re making connections<br>
+            in hidden layers of networks</p>
+        </blockquote>
+        <div class="prose">
+            <p>In October 2023, I undertook a monthlong email newsletter residency with The Eitch, a small press dedicated to publishing Indigenous writers. The resulting collection, <em>Pulse and Static</em>, is an experiment in the poetics of Indigenous futurism.</p>
+        </div>
+        <p class="links"><a href="pulse-and-static.pdf">Read four selections (PDF)</a></p>
+    </section>
+
+    <section class="block" id="avatar-in-chief">
+        <p class="eyebrow">04</p>
         <h2 class="item"><em>The Avatar in Chief</em></h2>
         <p class="sub">2026 · synthetic media · 6 min 21 sec · <a href="https://neurips.cc/virtual/2026/loc/sydney/160669">NeurIPS 2026 Creative AI Track</a></p>
         <div class="video">
@@ -97,7 +121,7 @@
     </section>
 
     <section class="block" id="netflix-lakota">
-        <p class="eyebrow">04</p>
+        <p class="eyebrow">05</p>
         <h2 class="item"><em>Netflix Lakota</em></h2>
         <p class="sub">2026 · speculative journalism and machine translation research · AmericasNLP Workshop at ACL 2026</p>
         <figure class="figure figure--narrow">
@@ -116,7 +140,7 @@
     </section>
 
     <section class="block" id="estuarymandering">
-        <p class="eyebrow">05</p>
+        <p class="eyebrow">06</p>
         <h2 class="item">Estuarymandering</h2>
         <p class="sub">2026 · speculative cartography · code</p>
         <figure class="figure">
@@ -132,7 +156,7 @@
     </section>
 
     <section class="block" id="writing">
-        <p class="eyebrow">06 · Writing</p>
+        <p class="eyebrow">07 · Writing</p>
         <h2 class="item">The Platonic Representation Hypothesis and the Vector Space as Evidence</h2>
         <p class="sub">2026 · independent essay · 20 pages</p>
         <div class="prose">
